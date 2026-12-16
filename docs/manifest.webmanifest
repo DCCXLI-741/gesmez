@@ -1,0 +1,16 @@
+{
+  "name": "GE.S.MEZ. - Gestione Scadenze Mezzi",
+  "short_name": "GE.S.MEZ.",
+  "description": "Banca dati e scadenzario dei mezzi e materiali.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#F2F2F7",
+  "icons": [
+    {"src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
